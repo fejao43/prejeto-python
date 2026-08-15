@@ -1,0 +1,13 @@
+Diferentes das tuplas, as listas são mutaveis, ou seja, você pode substituir, adicionar, etc...
+
+    EX:
+        lista = ['sopa','pudim','suco','peixe']
+        lista[0] = 'salmao'
+        resultado: ['salmao, 'pudim','suco',peixe']
+
+append: 'adiciona uma informação nova'
+lista.insert(0,'feijao'): 'adiciona mais uma informação na posição desejada'
+del lanche[3]:'apaga a informação'
+lanche.pop():'apaga a ultima informação'
+lanche.remove('feijao'): 'caso voce queira apagar usando o valor'
+lanche.sort(): 'organiza os valores'
