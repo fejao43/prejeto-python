@@ -27,6 +27,7 @@ while True:
     if perg >=0 and perg <= len(cadastro):
         print(f'as notas do aluno {cadastro[perg][0]}: {cadastro[perg][1]} , {cadastro[perg][2]}')
     elif perg == 999:
+        print('BOLETIM FINALIZADO')
         break
         
 
